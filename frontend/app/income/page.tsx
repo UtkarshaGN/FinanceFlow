@@ -1,4 +1,4 @@
-import Income from "@/components/ui/Income"
+import Income from "@/components/Income"
 
 
 function IncomePage() {

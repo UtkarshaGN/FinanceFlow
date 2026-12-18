@@ -1,9 +1,10 @@
+import Expense from "@/components/Expense"
 
 
 function ExpensePage() {
   return (
     <div>
-      <h1>Expenses</h1>
+      <Expense/>
     </div>
   )
 }

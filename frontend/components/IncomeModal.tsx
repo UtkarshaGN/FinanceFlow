@@ -12,7 +12,6 @@ import { ChevronDownIcon } from "lucide-react";
 import { Calendar } from "./ui/Calendar";
 
 
-
 export default function IncomeModal() {
 
   const[showEmojiPicker, setShowEmojiPicker] = useState(false)
@@ -23,14 +22,16 @@ export default function IncomeModal() {
   const[amount, setAmount] = useState("")
   const [date, setDate] = useState<Date | null>(null)
   const[open, setOpen] = useState(false)
+
   const handleEmojiSelect =(emojiObj:IEmojiObject)=>{
     setSelectedEmoji(emojiObj.emoji)
    setShowEmojiPicker(false) 
   }
+
   return (
-    <div className="flex flex-col">
+    <div className="flex shrink-0">
       <Dialog>
-        <DialogTrigger  render={<Button />}>
+        <DialogTrigger  render={<Button className="whitespace-nowrap" />}>
           Add button
         </DialogTrigger>
         <DialogContent>

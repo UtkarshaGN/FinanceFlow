@@ -13,7 +13,7 @@ function Sidebar() {
 
   return (
     <>
-      <div className="bg-amber-300 w-1/5  h-full p-10">
+      <div className="bg-amber-300 w-1/5 min-h-screen shrink-0 p-6">
         <div className="flex items-center gap-3">
           <CircleDollarSign />
           <span className="text-white font-semibold">FinanceFlow</span>
