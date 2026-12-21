@@ -23,46 +23,46 @@ export default function Expense() {
     <IncomeModal />
   </div>
 
-  {/* Income Overview */}
+  {/* Expense Overview */}
   <div className="w-full mt-7">
     <div className="w-full min-h-[320px] bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm">
 
       <div>
         <h2 className="text-lg font-semibold text-slate-800">
-          Income Overview
+          Expense Overview
         </h2>
         <p className="text-sm text-gray-500 mt-1">
-          Monitor your income over time and gain insights into your earnings.
+          Monitor your expense over time and gain insights into your earnings.
         </p>
       </div>
 
       {/* Chart */}
       <div className="w-full h-[220px] mt-6 flex items-center justify-center border-t border-gray-100">
         <p className="text-sm text-gray-400">
-          Income chart will appear here
+          Expense chart will appear here
         </p>
       </div>
 
     </div>
   </div>
 
-  {/* Income List */}
+  {/* Expense List */}
   <div className="w-full mt-6">
     <div className="w-full bg-white border border-gray-200 rounded-2xl p-5 md:p-6 shadow-sm">
 
       <div className="mb-6">
         <h2 className="text-lg font-semibold text-slate-800">
-          Income Transactions
+          Expense Transactions
         </h2>
         <p className="text-sm text-gray-500 mt-1">
           View and manage all your income records.
         </p>
       </div>
 
-      {/* Income Grid */}
+      {/* Expense Grid */}
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-8 gap-y-6">
 
-        {/* Income Item 1 */}
+        {/* Expense Item 1 */}
         <div className="flex items-center justify-between gap-3 py-3 border-b border-gray-100">
 
           {/* Left Section */}

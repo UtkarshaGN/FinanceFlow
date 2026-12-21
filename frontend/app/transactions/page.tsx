@@ -1,11 +1,12 @@
 
-
+import Transactions from  "@/components/Transactions"
 function TransactionPage() {
   return (
     <div>
-      <h1>TransactionPage</h1>
+    <Transactions/>
     </div>
   )
 }
 
 export default TransactionPage
+
