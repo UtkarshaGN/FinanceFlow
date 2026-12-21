@@ -1,7 +1,7 @@
 import { Table, TableBody, TableHead, TableHeader, TableRow } from "./ui/table";
 
 
- function TransactionPage() {
+ function Transactions() {
   return (
     <div className="w-full min-h-screen px-5 py-6 md:px-8 bg-gray-50">
     
@@ -66,4 +66,4 @@ import { Table, TableBody, TableHead, TableHeader, TableRow } from "./ui/table";
       </div>
   )
 }
-export default TransactionPage;
+export default Transactions;

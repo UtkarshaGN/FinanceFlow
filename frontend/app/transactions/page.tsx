@@ -1,9 +1,10 @@
+import Transactions from "@/components/Transactions"
 
-import Transactions from  "@/components/Transactions"
+
 function TransactionPage() {
   return (
     <div>
-    <Transactions/>
+   <Transactions/>
     </div>
   )
 }

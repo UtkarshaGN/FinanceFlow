@@ -6,7 +6,7 @@ import { useState } from "react";
 
 export default function Expense() {
   return (
-    <div>
+    <>
       <div className="w-full min-h-screen px-5 py-6 md:px-8 bg-gray-50">
 
   {/* Header */}
@@ -105,6 +105,6 @@ export default function Expense() {
   </div>
 
 </div>
-    </div>
+    </>
   )
 }

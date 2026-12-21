@@ -1,11 +1,10 @@
+import Dashboard from "@/components/Dashboard"
 
 
-function App() {
+function DashboardPage() {
   return (
-    <div>
-    
-    </div>
+  <Dashboard/>
   )
 }
 
-export default App
+export default DashboardPage;
