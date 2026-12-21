@@ -1,4 +1,5 @@
-import Transactions from "@/components/Transactions"
+import Transactions from "@/components/transactions"
+
 
 
 function TransactionPage() {
